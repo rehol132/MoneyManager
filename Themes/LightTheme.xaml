@@ -1,0 +1,18 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Мягкая светлая тема (комфортная для глаз) -->
+    <SolidColorBrush x:Key="WindowBackgroundBrush" Color="#E9ECEF"/>
+    <SolidColorBrush x:Key="CardBackgroundBrush" Color="#F8F9FA"/>
+    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#DEE2E6"/>
+    <SolidColorBrush x:Key="InputBorderBrush" Color="#CED4DA"/>
+
+    <SolidColorBrush x:Key="TextBrush" Color="#212529"/>
+    <SolidColorBrush x:Key="TextMutedBrush" Color="#6C757D"/>
+
+    <SolidColorBrush x:Key="AccentBrush" Color="#4D6BF0"/>
+    <SolidColorBrush x:Key="ErrorBrush" Color="#E03131"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#0CA678"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#CED4DA"/>
+
+</ResourceDictionary>

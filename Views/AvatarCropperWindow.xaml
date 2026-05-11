@@ -1,0 +1,41 @@
+﻿<Window x:Class="MoneyManager.Views.AvatarCropperWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Обрезка аватара" Height="550" Width="550"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{DynamicResource WindowBackgroundBrush}">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{DynamicResource CardBackgroundBrush}" 
+                BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" 
+                CornerRadius="8" MouseDown="ImageArea_MouseDown" 
+                MouseMove="ImageArea_MouseMove" MouseUp="ImageArea_MouseUp" 
+                ClipToBounds="True" Cursor="Cross">
+            <Grid x:Name="ImageContainer">
+                <Image x:Name="ImagePreview" Stretch="Uniform" IsHitTestVisible="False"/>
+
+                <!-- 🔥 Rectangle без Canvas, используем Margin -->
+                <Rectangle x:Name="CropRect" Stroke="#667eea" StrokeThickness="2" 
+                           Fill="#40667eea" Visibility="Collapsed" 
+                           IsHitTestVisible="False"
+                           HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            </Grid>
+        </Border>
+
+        <WrapPanel Grid.Row="1" HorizontalAlignment="Center" Margin="0,15,0,0">
+            <Button x:Name="BtnCrop" Content="✂️ Обрезать" Style="{StaticResource PrimaryButton}" 
+                    Margin="5" Padding="15,8" Click="BtnCrop_Click"/>
+            <Button Content="🖼️ Без обрезки" Style="{StaticResource PrimaryButton}" 
+                    Background="#667eea" Margin="5" Padding="15,8" Click="BtnNoCrop_Click"/>
+            <Button Content="🔄 Сброс" Style="{StaticResource SecondaryButton}" 
+                    Margin="5" Padding="15,8" Click="BtnReset_Click"/>
+            <Button Content="❌ Отмена" Style="{StaticResource SecondaryButton}" 
+                    Margin="5" Padding="15,8" Click="BtnCancel_Click"/>
+        </WrapPanel>
+    </Grid>
+</Window>
